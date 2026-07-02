@@ -5,8 +5,8 @@
   "description": "JMUNZ animated merch store with Stripe and PayPal checkout",
   "main": "server.js",
   "scripts": {
-    "start": "node server.js",
-    "dev": "node --watch server.js"
+    "start": "node init && node server.js",
+    "dev": "node init && node --watch server.js"
   },
   "engines": {
     "node": ">=18"
